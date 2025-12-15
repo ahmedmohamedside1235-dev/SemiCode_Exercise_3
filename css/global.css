@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.container{
+    width: 85%;
+    margin: auto;
+    overflow: auto;
+}
+img{
+    width: 100%;
+    border-radius: 25px;
+}
+
+h2{
+    text-align: center;
+    color: #fff;
+    font-size: 60px;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+section{
+    padding: 40px 0;
+}
+
+.float-left{
+    float: left;
+}
+
+.float-right{
+    float: right;
+}

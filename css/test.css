@@ -1,0 +1,204 @@
+body{
+    font-family: "Barlow Condensed", sans-serif;
+    box-sizing: border-box;
+}
+
+nav{
+    border-bottom: 0.5px solid #fff;
+}
+
+nav .content{
+    padding-block: 11px;
+}
+
+nav div.image{
+    width: 10%;
+}
+
+
+nav div.image img{
+    width: 100%;
+    float: left;
+    margin-bottom: 15px;
+}
+
+nav  div.links{
+    float: right;
+    margin-top: 30px;
+}
+
+nav ul li{
+    display: inline-block;
+    color: #fff;
+}
+
+nav ul li a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 27px;
+    font-weight: 450;
+}
+nav ul li:not(:last-child) a{
+    margin-right: 20px;
+}
+
+header{
+    height: 100vh;
+    background-color: #3E3E3E;
+}
+header .container .head{
+    text-align: center;
+    margin: 60px 0px 90px 0px;
+    color: #fff;
+}
+header .container .head img{
+    width: 20%;
+}
+
+header .container .head h1{
+    font-size: 70px;
+    font-weight: 500;
+    margin-block: 10px;
+}
+
+header .container .head p{
+    font-size: 25px;
+    font-weight: 300;
+}
+
+
+#About {
+    background-color: #73281A;
+    padding-block: 45px;
+}
+
+#About .part1{
+    width: 50%;
+    color: #fff;
+    text-align: center;
+    padding: 0 38px 20px 38px;
+    margin-bottom: 10px;
+}
+
+#About .part1 h2{
+    font-size: 80px;
+    font-weight: 500;
+    margin: 0;
+}
+#About .part1 h4{
+    font-size: 20px ;
+    margin: 10px 0 30px 0;
+}
+#About .part1 p{
+    text-align: initial;
+    line-height: 2;
+    letter-spacing: 2px;
+}
+
+#About .part1 p span{
+    background-color: #FF894F;
+    padding: 5px;
+    border-radius: 5px;
+    color: #000;
+    font-weight: 500;
+}
+
+#About .part2{
+    width: 50%;
+}
+
+#Menu {
+    background-color: #3E3E3E;
+    padding-block: 40px;
+}
+
+#Menu .content{
+    overflow: auto;
+}
+
+#Menu .content .burger {
+    width: 50%;
+    padding: 20px 40px;
+    color: #fff;
+}
+
+#Menu .content .burger img{
+    width: 100%;
+}
+
+#Menu .content .burger h3{
+    text-align: center;
+    margin: 20px 0;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+#Menu .content .burger ul{
+    overflow: auto;
+    list-style: square;
+    margin-block: 8px;
+    padding-left: 20px;
+}
+
+#Menu .content .burger ul li{
+    width: 25%;
+    color: #fff;
+}
+
+#Book{
+    background-color: #73281A;
+    color: #fff;
+}
+#Book form{
+    width: 40%;
+    margin: auto;
+}
+
+#Book form .input{
+    margin-block: 40px;
+}
+
+#Book form .input label{
+    margin-bottom: 15px;
+    display: block;
+}
+
+#Book form input{
+    width: 100%;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+}
+
+
+#Book form .input textarea{
+    resize: none;
+    width: 100%;
+    height: 160px;
+    border-radius: 5px ;
+    border: none;
+}
+
+#Book form button{
+    width: 100%;
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+    height: 50px;
+    border-radius: 10px;
+    font-size: 30px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+footer{
+    background-color: #333333;
+}
+
+footer p{
+    text-align: center;
+    color: #fff;
+    font-size: 20px;
+    padding-block: 20px;
+    letter-spacing: 2px;
+}
